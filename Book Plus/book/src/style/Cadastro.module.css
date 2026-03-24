@@ -1,0 +1,87 @@
+.container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+
+/* CARD */
+.card {
+    background-color: #020617;
+    padding: 30px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    border: 1px solid #1e293b;
+}
+
+.card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+/* FORM */
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.formGroup label {
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #cbd5f5;
+}
+
+.formGroup input {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background-color: #1e293b;
+    color: #fff;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.formGroup input:focus {
+    border: 1px solid #38bdf8;
+}
+
+/* BOTÃO */
+.btnPrimary {
+    width: 100%;
+    padding: 12px;
+    background-color: #38bdf8;
+    color: #020617;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.btnPrimary:hover {
+    background-color: #0ea5e9;
+}
+
+/* LINKS */
+.authLink {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.authLink a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.authLink a:hover {
+    text-decoration: underline;
+}
